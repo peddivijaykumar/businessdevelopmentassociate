@@ -1,0 +1,25 @@
+{
+  "name": "bda-team-module",
+  "version": "1.0.0",
+  "description": "BDA Team Module - Manufacturing Lead Pipeline Management System",
+  "scripts": {
+    "install-all": "cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "start": "node backend/server.js",
+    "heroku-postbuild": "cd frontend && npm install && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  },
+  "keywords": [
+    "manufacturing",
+    "BDA",
+    "lead-pipeline",
+    "sales-tracking",
+    "CRM"
+  ],
+  "author": "",
+  "license": "MIT"
+}
